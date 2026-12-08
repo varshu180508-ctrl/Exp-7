@@ -35,7 +35,7 @@ Add names and details to the diagram.
 Save the project using File → Save As.
 
 # DIAGRAMS:
-```
+
 USE CASE DIAGRAM
 
 <img width="591" height="431" alt="Screenshot 2026-12-08 100507" src="https://github.com/user-attachments/assets/2bfe4366-cf73-445a-b2bd-890c7a82c454" />
@@ -59,7 +59,7 @@ ACTIVITY DIARAM
 SEQUENCE DIAGRAM
 
 <img width="605" height="434" alt="Screenshot 2026-12-08 100600" src="https://github.com/user-attachments/assets/a495af83-f9a5-4587-81a3-194a256d19d0" />
-```
+
 
 
 # RESULT:
